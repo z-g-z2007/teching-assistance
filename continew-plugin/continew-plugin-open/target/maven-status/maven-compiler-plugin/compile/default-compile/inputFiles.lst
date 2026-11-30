@@ -1,0 +1,14 @@
+D:\zgz\java\teching-assistance\continew-plugin\continew-plugin-open\src\main\java\top\continew\admin\open\config\OpenConfiguration.java
+D:\zgz\java\teching-assistance\continew-plugin\continew-plugin-open\src\main\java\top\continew\admin\open\controller\AppController.java
+D:\zgz\java\teching-assistance\continew-plugin\continew-plugin-open\src\main\java\top\continew\admin\open\handler\SaCheckPermissionHandler.java
+D:\zgz\java\teching-assistance\continew-plugin\continew-plugin-open\src\main\java\top\continew\admin\open\mapper\AppMapper.java
+D:\zgz\java\teching-assistance\continew-plugin\continew-plugin-open\src\main\java\top\continew\admin\open\model\entity\AppDO.java
+D:\zgz\java\teching-assistance\continew-plugin\continew-plugin-open\src\main\java\top\continew\admin\open\model\query\AppQuery.java
+D:\zgz\java\teching-assistance\continew-plugin\continew-plugin-open\src\main\java\top\continew\admin\open\model\req\AppReq.java
+D:\zgz\java\teching-assistance\continew-plugin\continew-plugin-open\src\main\java\top\continew\admin\open\model\resp\AppDetailResp.java
+D:\zgz\java\teching-assistance\continew-plugin\continew-plugin-open\src\main\java\top\continew\admin\open\model\resp\AppResp.java
+D:\zgz\java\teching-assistance\continew-plugin\continew-plugin-open\src\main\java\top\continew\admin\open\model\resp\AppSecretResp.java
+D:\zgz\java\teching-assistance\continew-plugin\continew-plugin-open\src\main\java\top\continew\admin\open\service\AppService.java
+D:\zgz\java\teching-assistance\continew-plugin\continew-plugin-open\src\main\java\top\continew\admin\open\service\impl\AppServiceImpl.java
+D:\zgz\java\teching-assistance\continew-plugin\continew-plugin-open\src\main\java\top\continew\admin\open\sign\OpenApiSignTemplate.java
+D:\zgz\java\teching-assistance\continew-plugin\continew-plugin-open\src\main\java\top\continew\admin\open\util\OpenApiUtils.java
